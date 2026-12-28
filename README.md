@@ -1,99 +1,99 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=200&section=header&text=Hi%20There,%20I'm%20Subhodeep%20Roy&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e75b6,100:00d4ff&height=230&section=header&text=Subhodeep%20Roy&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=MERN%20%E2%80%A2%20Gen%20AI%20%E2%80%A2%20Cloud&descAlignY=57&descSize=18" width="100%" alt="Subhodeep Roy"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Web+Developer+from+India;MERN+Stack+Enthusiast;Always+Curious%2C+Always+Learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=650&height=60&lines=Hi+there+%F0%9F%91%8B+I'm+Subhodeep;Web+Developer+from+India+%F0%9F%87%AE%F0%9F%87%B3;MERN+Stack+%2B+Gen+AI+Enthusiast;Always+Curious%2C+Always+Learning" alt="Typing intro"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=subhodeeproy17&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="profile views"/>
+<p>
+  <a href="https://drive.google.com/file/d/1iZPYzgHABqhsJMOhpTlOTIrHI-R8hcj7/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-0e75b6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
+  <a href="mailto:subhodeeproy37@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/subhodeep-roy-423a2a274/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://komarev.com/ghpvc/?username=subhodeeproy17&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
+</p>
 
 </div>
 
-<br/>
+## 🚀 About Me
 
-## About Me
+```js
+const subhodeep = {
+  location: "India",
+  role: "Web Developer | Freelancer at Scaler AI Labs",
+  learning: ["MERN Stack (deeper)", "Gen AI"],
+  exploring: ["System Design", "Cloud (GCP)"],
+  funFact: "I'm really curious about everything",
+};
+```
 
-- **Currently working as a freelancer at:** [Scaler AI Labs](https://github.com/SubhodeepRoy17/)
-- **Currently learning:** Deepening my skills in the MERN stack and Gen AI
-- **Fun fact:** I'm really curious about everything
-- **Resume:** [View here](https://drive.google.com/file/d/1iZPYzgHABqhsJMOhpTlOTIrHI-R8hcj7/view?usp=sharing)
-- **Email:** subhodeeproy37@gmail.com
-- **Location:** India
-- **Currently exploring:** System Design & Cloud (GCP)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00d4ff,100:0d1117&height=2" width="100%" alt=""/>
 
-<br/>
+## 🛠️ Tech Arsenal
 
-## Connect With Me
+<div align="center">
 
-<p align="left">
-<a href="https://www.linkedin.com/in/subhodeep-roy-423a2a274/" target="blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://www.kaggle.com/r18sroy" target="blank">
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
-</a>
-<a href="https://www.facebook.com/profile.php?id=61556077994593" target="blank">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-</a>
-<a href="https://www.instagram.com/subhodeep855" target="blank">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-<a href="https://www.hackerrank.com/profile/subhodeeproy37" target="blank">
-  <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
-</a>
-<a href="https://leetcode.com/u/subhodeeproy18/" target="blank">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-</a>
-</p>
+**Languages**
 
-<br/>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,html,css" alt="C, C++, Java, Python, JavaScript, HTML, CSS"/>
 
-## Languages & Tools
+**Web & Backend**
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,html,css,bootstrap,tailwind,react,nextjs,nodejs,express,django,flask,mongodb,mysql,postgres,firebase,docker,gcp,git,figma,pytorch,tensorflow,opencv,sklearn" alt="tech stack"/>
-</p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,django,flask,tailwind,bootstrap" alt="React, Next.js, Node.js, Express, Django, Flask, Tailwind, Bootstrap"/>
 
-<br/>
+**Database, Cloud & Tools**
 
-## Featured Projects
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,gcp,docker,git,figma" alt="MongoDB, MySQL, PostgreSQL, Firebase, GCP, Docker, Git, Figma"/>
 
-<p align="left">
+**AI / ML**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" alt="PyTorch, TensorFlow, OpenCV, scikit-learn"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00d4ff,100:0d1117&height=2" width="100%" alt=""/>
+
+## 💼 Featured Projects
+
+<div align="center">
+
 <a href="https://github.com/SubhodeepRoy17/mern-ecommerce">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=subhodeeproy17&repo=mern-ecommerce&theme=tokyonight" alt="mern-ecommerce"/>
+  <img src="https://raw.githubusercontent.com/subhodeeproy17/subhodeeproy17/output/pin-mern-ecommerce.svg" alt="mern-ecommerce"/>
 </a>
-</p>
-
-<br/>
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=subhodeeproy17&show_icons=true&locale=en&theme=tokyonight" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=subhodeeproy17&layout=compact&locale=en&theme=tokyonight" alt="Top langs"/>
-
-<img src="https://streak-stats.demolab.com/?user=subhodeeproy17&theme=tokyonight" alt="streak stats"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=subhodeeproy17&theme=tokyonight&row=1&column=7" alt="trophy"/>
 
 </div>
 
-<br/>
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=subhodeeproy17&theme=tokyo-night&hide_border=true" alt="activity graph" width="100%"/>
+<img height="170" src="https://raw.githubusercontent.com/subhodeeproy17/subhodeeproy17/output/stats.svg" alt="GitHub stats"/>
+<img height="170" src="https://raw.githubusercontent.com/subhodeeproy17/subhodeeproy17/output/top-langs.svg" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com/?user=subhodeeproy17&theme=tokyonight&hide_border=true" alt="Streak stats"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=subhodeeproy17&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph"/>
 
 </div>
 
-<br/>
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/subhodeeproy17/subhodeeproy17/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/subhodeeproy17/subhodeeproy17/output/snake.svg"/>
+  <img src="https://raw.githubusercontent.com/subhodeeproy17/subhodeeproy17/output/snake.svg" width="100%" alt="Snake eating my contributions"/>
+</picture>
+
+## 🤝 Find Me Elsewhere
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/subhodeeproy17/subhodeeproy17/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%"/>
+<a href="https://leetcode.com/u/subhodeeproy18/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="https://www.hackerrank.com/profile/subhodeeproy37"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
+<a href="https://www.kaggle.com/r18sroy"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+<a href="https://www.instagram.com/subhodeep855"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://www.facebook.com/profile.php?id=61556077994593"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e75b6,100:00d4ff&height=130&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&fontAlignY=70&animation=fadeIn" width="100%" alt="Thanks for visiting"/>
